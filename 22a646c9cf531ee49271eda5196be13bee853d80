@@ -1,0 +1,33 @@
+codegen/root_.gotpl
+  b5c714af4059d6a0 11
+codegen/testserver/compliant-int/generated-compliant-strict/schema.go
+  b5c714af4059d6a0 10,2312,2351,2390,2446,2494,2552,2607,2662,2721
+_examples/enum/api/exec.go
+  b5c714af4059d6a0 10,3159,3215,3263,3321,3376,3431,3490
+codegen/generated!.gotpl
+  b5c714af4059d6a0 12
+_examples/starwars/generated/exec.go
+  b5c714af4059d6a0 10,4117,4227,4268,4436,4482,4531,4720,4763,4848,4904,4952,5010,5065,5120,5179
+codegen/testserver/compliant-int/generated-default/schema.go
+  b5c714af4059d6a0 10,2312,2351,2390,2446,2494,2552,2607,2662,2721
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8",
+  "base_commit_sha": "22a646c9cf531ee49271eda5196be13bee853d80",
+  "prompts": {
+    "b5c714af4059d6a0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c5943936-0cb7-40c6-8bcf-87203ecf9648",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "Ergon Copeland",
+      "messages": [],
+      "total_additions": 940,
+      "total_deletions": 816,
+      "accepted_lines": 869,
+      "overriden_lines": 7
+    }
+  }
+}
